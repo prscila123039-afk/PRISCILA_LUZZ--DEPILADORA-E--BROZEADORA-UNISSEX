@@ -1,0 +1,496 @@
+
+
+/* =========================================
+   PRISCILA LUZ | IDENTIDADE VISUAL
+   Depilação e Bronzeamento
+   ========================================= */
+
+/* 1. CONFIGURAÇÕES GERAIS */
+
+:root {
+    --roxo-escuro: #50345f;
+    --roxo: #79518f;
+    --roxo-claro: #a77bc0;
+    --lilas: #f3eafa;
+    --lilas-suave: #faf7fc;
+    --branco: #ffffff;
+    --texto: #49414d;
+    --dourado: #c9a45c;
+
+    --sombra: 0 10px 35px rgba(80, 52, 95, 0.09);
+    --transicao: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--branco);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* 2. CABEÇALHO */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 18px 8%;
+    background: rgba(255, 255, 255, 0.97);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    border-bottom: 1px solid #eee7f2;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.03);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--roxo-escuro);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--roxo-escuro);
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transicao);
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: var(--roxo-claro);
+    transition: var(--transicao);
+}
+
+nav a:hover {
+    color: var(--roxo-claro);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* 3. PÁGINA INICIAL */
+
+.hero {
+    min-height: 580px;
+    padding: 120px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            #eadcf5,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #faf7fc,
+            #f0e5f7
+        );
+}
+
+.hero h1 {
+    color: var(--roxo-escuro);
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 800;
+    letter-spacing: 3px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: var(--roxo);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 10px auto;
+    font-size: 17px;
+}
+
+.hero p strong {
+    color: var(--roxo-escuro);
+    font-size: 21px;
+}
+
+/* 4. BOTÕES */
+
+.botao {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        var(--roxo),
+        var(--roxo-escuro)
+    );
+
+    color: var(--branco);
+    padding: 15px 32px;
+
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-top: 25px;
+
+    box-shadow: 0 8px 20px rgba(80, 52, 95, 0.20);
+
+    transition: var(--transicao);
+}
+
+.botao:hover {
+    background: var(--roxo-claro);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(80, 52, 95, 0.25);
+}
+
+/* 5. SEÇÕES */
+
+section {
+    padding: 90px 10%;
+}
+
+section h2 {
+    color: var(--roxo-escuro);
+    font-size: clamp(27px, 4vw, 36px);
+    font-weight: 750;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+section p {
+    max-width: 850px;
+    margin: 15px auto;
+    text-align: center;
+    line-height: 1.9;
+}
+
+section p strong {
+    color: var(--roxo);
+}
+
+/* 6. SEÇÕES COM FUNDO LILÁS */
+
+.destaque {
+    background: var(--lilas-suave);
+}
+
+/* 7. CARTÕES DE SERVIÇOS */
+
+.cartoes {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 28px;
+
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.cartao {
+    background: var(--branco);
+
+    padding: 35px 25px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    border: 1px solid #f0e8f5;
+
+    box-shadow: var(--sombra);
+
+    transition: var(--transicao);
+}
+
+.cartao:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(80, 52, 95, 0.15);
+    border-color: #d9c3e5;
+}
+
+.cartao h3 {
+    color: var(--roxo);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.cartao p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 8. LISTA DE PROCEDIMENTOS */
+
+.lista {
+    max-width: 650px;
+    margin: 35px auto;
+
+    padding: 30px 40px;
+
+    background: var(--branco);
+
+    border-radius: 18px;
+
+    box-shadow: var(--sombra);
+    border: 1px solid #f0e8f5;
+}
+
+.lista ul {
+    list-style: none;
+}
+
+.lista li {
+    padding: 11px 0;
+    border-bottom: 1px solid #f1eaf4;
+    color: var(--texto);
+    font-weight: 500;
+}
+
+.lista li:last-child {
+    border-bottom: none;
+}
+
+.lista li::before {
+    content: "✓";
+    color: var(--roxo);
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* 9. SOBRE A PROFISSIONAL */
+
+.sobre {
+    background: var(--lilas);
+    text-align: center;
+}
+
+.sobre p {
+    max-width: 780px;
+}
+
+/* 10. AVALIAÇÕES */
+
+.avaliacoes {
+    text-align: center;
+}
+
+.estrelas {
+    color: var(--dourado);
+    font-size: 38px;
+    letter-spacing: 7px;
+    margin: 25px 0;
+}
+
+/* 11. CONTATO */
+
+.contato {
+    background: linear-gradient(
+        135deg,
+        #f8f1fc,
+        #eee2f5
+    );
+
+    text-align: center;
+}
+
+.contato p {
+    margin: 20px auto;
+}
+
+.contato p strong {
+    color: var(--roxo-escuro);
+}
+
+/* 12. RODAPÉ */
+
+footer {
+    background: var(--roxo-escuro);
+    color: var(--branco);
+
+    text-align: center;
+
+    padding: 35px 20px;
+
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* 13. RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+}
+
+/* 14. RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 75px 20px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero h2 {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .cartoes {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cartao {
+        padding: 30px 20px;
+    }
+
+    .lista {
+        padding: 25px;
+    }
+
+    .botao {
+        padding: 14px 24px;
+        font-size: 14px;
+        max-width: 100%;
+    }
+
+    .estrelas {
+        font-size: 30px;
+    }
+}
+
+/* 15. ACESSIBILIDADE */
+
+a:focus-visible {
+    outline: 3px solid var(--roxo-claro);
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
